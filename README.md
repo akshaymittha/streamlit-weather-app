@@ -1,2 +1,18 @@
-# streamlit-weather-app
-A Streamlit-based weather application using WeatherAPI to display live current conditions and multi-day forecasts.
+# 🌥️ Streamlit Weather App
+
+A simple weather application built with Streamlit and WeatherAPI.  
+Features:
+- Current weather conditions
+- Multi-day forecast
+- Options to show humidity and wind speed
+- Celsius/Fahrenheit toggle
+
+## Installation
+```bash
+pip install streamlit
+pip install requests
+streamlit run <app.py> #replace app.py with your project name
+```
+
+## Configuration
+Replace api_key in app.py with your WeatherAPI key.
