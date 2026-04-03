@@ -16,3 +16,7 @@ streamlit run <app.py> #replace app.py with your project name
 
 ## Configuration
 Replace api_key in app.py with your WeatherAPI key.
+
+
+## Live URL 
+https://app-weather-app-jksbv2fcssv7v85marwlob.streamlit.app/
